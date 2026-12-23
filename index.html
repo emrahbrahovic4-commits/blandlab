@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlandLab Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <h1>BLANDLAB</h1>
+        <div id="controls">
+            <button id="recordBtn">Record</button>
+            <button id="playBtn" disabled>Play Track</button>
+            <button id="passBtn" type="button">Creator Pass ($3.99)</button>
+        </div>
+    </div>
+
+    <div id="passModal" class="modal hidden" aria-hidden="true">
+        <div class="modal-card">
+            <h2>BlandLab Creator Pass</h2>
+            <p>One-time starter pack for <strong>$3.99</strong>—unlock voice changers, extra vocal FX, and clean WAV exports while keeping recording &amp; playback free.</p>
+            <div class="modal-actions">
+                <button id="unlockDemoBtn" type="button">Unlock Pass</button>
+                <button id="closeModalBtn" type="button">Maybe Later</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
